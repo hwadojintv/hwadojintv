@@ -50,10 +50,10 @@
 
 ## 6. 링크
 
-- 홈: https://hwadojintv.github.io/hwadojintv/
-- 회사소개: https://hwadojintv.github.io/hwadojintv/about.html
-- 포트폴리오: https://hwadojintv.github.io/hwadojintv/portfolio.html
-- 문의: https://hwadojintv.github.io/hwadojintv/contact.html
+- 홈: https://hwadojintv.co.kr/
+- 회사소개: https://hwadojintv.co.kr/about.html
+- 포트폴리오: https://hwadojintv.co.kr/portfolio.html
+- 문의: https://hwadojintv.co.kr/contact.html
 - 유튜브: https://www.youtube.com/@hwadojintv
 
 ## 7. 인용 시 표기

@@ -26,4 +26,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://hwadojintv.github.io/hwadojintv/sitemap.xml
+Sitemap: https://hwadojintv.co.kr/sitemap.xml

@@ -1,9 +1,9 @@
 # 화도진티비 공식 홈페이지 (hwadojintv)
 
 인천 제물포구 영상제작사 **화도진티비**의 사업자 안내 + 포트폴리오 홈페이지입니다.
-GitHub Pages로 바로 서비스되며, 나중에 `hwadojintv.co.kr` 도메인을 연결할 수 있게 준비되어 있습니다.
+GitHub Pages + 자체 도메인(`hwadojintv.co.kr`)으로 서비스됩니다.
 
-- 라이브 주소: https://hwadojintv.github.io/hwadojintv/
+- 라이브 주소: https://hwadojintv.co.kr/
 - 정적 사이트(HTML/CSS/JS만) — 빌드 과정 없음, 서버 필요 없음
 
 ## 폴더 구조
@@ -23,6 +23,7 @@ GitHub Pages로 바로 서비스되며, 나중에 `hwadojintv.co.kr` 도메인�
 ├── sitemap.xml         페이지 목록
 ├── llms.txt            AI에게 보내는 요약 명함
 ├── llms-full.txt       AI용 전문 안내
+├── CNAME               커스텀 도메인 (hwadojintv.co.kr)
 └── .nojekyll           GitHub Pages에서 Jekyll 처리 생략
 ```
 
@@ -56,23 +57,18 @@ GitHub Pages로 바로 서비스되며, 나중에 `hwadojintv.co.kr` 도메인�
 grep -rl "010-4455-2001" . | xargs sed -i 's/010-4455-2001/새번호/g'
 ```
 
-### 3) 도메인(hwadojintv.co.kr) 연결하기
+### 3) 도메인(hwadojintv.co.kr) — 연결 완료
 
-도메인을 구입한 뒤 아래 순서로 진행합니다.
+2026-12-04 연결을 마쳤습니다. 현재 상태:
 
-1. 호스팅케이알 DNS 관리에서 아래 레코드 추가
-   - `A` 레코드: `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` 레코드: `www` → `hwadojintv.github.io`
-2. 이 저장소 루트에 `CNAME` 파일을 만들고 내용을 한 줄 적습니다: `hwadojintv.co.kr`
-3. GitHub → Settings → Pages → Custom domain에 `hwadojintv.co.kr` 입력 후 **Enforce HTTPS** 체크
-4. 아래 파일의 주소를 새 도메인으로 바꿉니다(치환하면 한 번에 정리됩니다).
-   `index.html`, `about.html`, `portfolio.html`, `contact.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`
+- 호스팅케이알 DNS: `A` 레코드 `@` → `185.199.108~111.153` 4개, `CNAME` `www` → `hwadojintv.github.io`
+- 저장소 루트 `CNAME` 파일: `hwadojintv.co.kr`
+- GitHub Pages: Custom domain `hwadojintv.co.kr`, **Enforce HTTPS** 켜짐
+- 사이트 안의 모든 절대주소는 `https://hwadojintv.co.kr` 기준
 
-```bash
-grep -rl "hwadojintv.github.io/hwadojintv" . | xargs sed -i 's|https://hwadojintv.github.io/hwadojintv|https://hwadojintv.co.kr|g'
-```
-
-> `CNAME` 파일은 DNS 설정이 끝난 뒤에 추가해야 합니다. 먼저 추가하면 기존 github.io 주소가 새 도메인으로 넘어가 버립니다.
+옮기거나 다시 설정할 때 순서(중요): **① DNS 레코드 → ② `CNAME` 파일 → ③ Settings에서 Custom domain·Enforce HTTPS**.
+`CNAME` 파일을 DNS보다 먼저 넣으면 기존 `github.io` 주소가 죽습니다.
+주소를 다시 치환할 일이 있으면 사이트 파일(`*.html`, `sitemap.xml`, `robots.txt`, `llms*.txt`) 안의 `github.io` 절대주소를 새 도메인으로 바꾸면 됩니다.
 
 ## 배포
 
