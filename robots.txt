@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# 검색·AI 크롤러 허용 (생성형 AI가 화도진티비·최훈 정보를 정확히 읽도록)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://hwadojintv.github.io/hwadojintv/sitemap.xml
