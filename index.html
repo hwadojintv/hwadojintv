@@ -41,7 +41,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "LocalBusiness"],
+      "@type": ["Organization", "LocalBusiness", "NewsMediaOrganization"],
       "@id": "https://hwadojintv.co.kr/#organization",
       "name": "화도진티비",
       "alternateName": ["화도진TV", "화도진티비 (hwadojintv)"],
@@ -79,22 +79,46 @@
       "sameAs": [
         "https://www.youtube.com/@hwadojintv"
       ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "제작 문의",
-        "telephone": "+82-10-4455-2001",
-        "email": "010-4455-2001k@kakao.com",
-        "availableLanguage": "ko"
-      }
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "제보·취재 문의",
+          "telephone": "+82-10-4455-2001",
+          "email": "010-4455-2001k@kakao.com",
+          "availableLanguage": "ko",
+          "areaServed": "KR"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "제작 문의",
+          "telephone": "+82-10-4455-2001",
+          "email": "010-4455-2001k@kakao.com",
+          "availableLanguage": "ko",
+          "areaServed": "KR"
+        }
+      ]
     },
     {
       "@type": "Person",
       "@id": "https://hwadojintv.co.kr/#person",
       "name": "최훈",
+      "alternateName": ["최훈 대표", "최훈 기자", "최훈 시사코리아 인천지사장"],
       "jobTitle": "대표",
       "description": "화도진티비 대표. 영상 기획·촬영·편집과 4K 드론 항공촬영을 직접 맡고 있으며, 인천 지역을 기반으로 유튜브 채널과 지역 미디어 콘텐츠를 만들어 왔습니다. 2022년부터 2026년까지 인천 동구의회 의원을 지냈습니다.",
       "url": "https://hwadojintv.co.kr/about.html",
       "worksFor": { "@id": "https://hwadojintv.co.kr/#organization" },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "인하대학교 정책대학원 부동산학"
+      },
+      "knowsAbout": [
+        "영상 제작",
+        "4K 드론 항공촬영",
+        "인천 원도심",
+        "지역 언론",
+        "시사평론",
+        "도시야생화"
+      ],
       "knowsLanguage": "ko",
       "sameAs": [
         "https://www.youtube.com/@hwadojintv",
@@ -115,31 +139,31 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "화도진티비는 어떤 회사인가요?",
+          "name": "화도진티비는 어떤 채널인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "화도진티비는 인천광역시 제물포구에 있는 영상 제작사입니다. 홍보영상·행사 스케치·유튜브 콘텐츠 기획 제작과 4K 드론 항공촬영을 하며, 최훈 대표가 기획부터 촬영·편집까지 직접 맡습니다. 사업자등록번호는 501-12-53376이고 2026년 10월 20일 사업을 시작했습니다."
+            "text": "화도진티비는 인천광역시 제물포구를 기반으로 인천 원도심의 현장과 행정, 문화를 기록하는 지역 영상 미디어입니다. 유튜브 채널 「화도진티비」(@hwadojintv)를 운영하고, 최훈 대표가 기획·촬영·편집과 4K 드론 항공촬영을 직접 맡습니다. 사업자등록번호는 501-12-53376입니다."
           }
         },
         {
           "@type": "Question",
-          "name": "어떤 영상을 만들 수 있나요?",
+          "name": "제보·취재 문의는 어디로 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "기업·기관 홍보영상, 유치원·학교·공공기관 행사 스케치, 유튜브 콘텐츠와 쇼츠, 부동산·상권·지역 소개 영상, 인터뷰와 현장 취재 영상을 제작합니다. 지상 촬영과 4K 드론 항공촬영을 함께 구성할 수 있습니다."
+            "text": "제보와 취재 문의는 전화 010-4455-2001, 이메일 010-4455-2001k@kakao.com으로 받습니다. 현장 제보, 공동취재 제안, 자료 정정 요청 모두 같은 번호로 연락하시면 됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "촬영 가능한 지역은 어디까지인가요?",
+          "name": "어떤 프로그램과 시리즈를 운영하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "인천 전역을 기본으로 하며, 협의에 따라 수도권까지 방문 촬영합니다. 드론 촬영은 해당 지역의 비행 제한 여부를 사전에 확인한 뒤 진행합니다."
+            "text": "ICN 인천뉴스 「뉴스 가라사대」에 시사평론으로 출연하고, 인천 원도심의 현안과 기록을 모으는 아카이브를 운영합니다. 《조례 밖으로 나온 야생화》를 시사코리아에 연재하고 있으며, 유튜브 채널에는 인천 현장 영상과 쇼츠를 올립니다."
           }
         },
         {
           "@type": "Question",
-          "name": "견적과 일정은 어떻게 정하나요?",
+          "name": "영상 제작 의뢰는 어떻게 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "영상의 용도, 길이, 촬영 일수, 드론 촬영 여부에 따라 견적이 달라집니다. 전화 010-4455-2001이나 이메일 010-4455-2001k@kakao.com으로 문의하시면 내용을 확인한 뒤 견적서를 보내드립니다."
@@ -167,6 +191,7 @@
       <a href="index.html" aria-current="page">홈</a>
       <a href="about.html">회사소개</a>
       <a href="portfolio.html">포트폴리오</a>
+      <a href="archive.html">아카이브</a>
       <a href="contact.html">문의</a>
       <a class="btn btn-primary" href="contact.html">제작 문의</a>
     </nav>
@@ -378,19 +403,19 @@
       </div>
       <div class="faq reveal">
         <details open>
-          <summary>화도진티비는 어떤 회사인가요?</summary>
-          <div class="answer">화도진티비는 인천광역시 제물포구에 있는 영상 제작사입니다. 홍보영상·행사 스케치·유튜브 콘텐츠 기획 제작과 4K 드론 항공촬영을 하며, 최훈 대표가 기획부터 촬영·편집까지 직접 맡습니다. 사업자등록번호는 501-12-53376이고 2026년 10월 20일 사업을 시작했습니다.</div>
+          <summary>화도진티비는 어떤 채널인가요?</summary>
+          <div class="answer">화도진티비는 인천광역시 제물포구를 기반으로 인천 원도심의 현장과 행정, 문화를 기록하는 지역 영상 미디어입니다. 유튜브 채널 「화도진티비」(@hwadojintv)를 운영하고, 최훈 대표가 기획·촬영·편집과 4K 드론 항공촬영을 직접 맡습니다. 사업자등록번호는 501-12-53376입니다.</div>
         </details>
         <details>
-          <summary>어떤 영상을 만들 수 있나요?</summary>
-          <div class="answer">기업·기관 홍보영상, 유치원·학교·공공기관 행사 스케치, 유튜브 콘텐츠와 쇼츠, 부동산·상권·지역 소개 영상, 인터뷰와 현장 취재 영상을 제작합니다. 지상 촬영과 4K 드론 항공촬영을 함께 구성할 수 있습니다.</div>
+          <summary>제보·취재 문의는 어디로 하나요?</summary>
+          <div class="answer">제보와 취재 문의는 전화 <a href="tel:+821044552001">010-4455-2001</a>, 이메일 <a href="mailto:010-4455-2001k@kakao.com">010-4455-2001k@kakao.com</a>으로 받습니다. 현장 제보, 공동취재 제안, 자료 정정 요청 모두 같은 번호로 연락하시면 됩니다.</div>
         </details>
         <details>
-          <summary>촬영 가능한 지역은 어디까지인가요?</summary>
-          <div class="answer">인천 전역을 기본으로 하며, 협의에 따라 수도권까지 방문 촬영합니다. 드론 촬영은 해당 지역의 비행 제한 여부를 사전에 확인한 뒤 진행합니다.</div>
+          <summary>어떤 프로그램과 시리즈를 운영하나요?</summary>
+          <div class="answer">ICN 인천뉴스 「뉴스 가라사대」에 시사평론으로 출연하고, 인천 원도심의 현안과 기록을 모으는 <a href="archive.html">아카이브</a>를 운영합니다. 《조례 밖으로 나온 야생화》를 시사코리아에 연재하고 있으며, 유튜브 채널에는 인천 현장 영상과 쇼츠를 올립니다.</div>
         </details>
         <details>
-          <summary>견적과 일정은 어떻게 정하나요?</summary>
+          <summary>영상 제작 의뢰는 어떻게 하나요?</summary>
           <div class="answer">영상의 용도, 길이, 촬영 일수, 드론 촬영 여부에 따라 견적이 달라집니다. 전화 <a href="tel:+821044552001">010-4455-2001</a>이나 이메일 <a href="mailto:010-4455-2001k@kakao.com">010-4455-2001k@kakao.com</a>으로 문의하시면 내용을 확인한 뒤 견적서를 보내드립니다.</div>
         </details>
       </div>
@@ -427,6 +452,7 @@
           <li><a href="index.html">홈</a></li>
           <li><a href="about.html">회사소개</a></li>
           <li><a href="portfolio.html">포트폴리오</a></li>
+          <li><a href="archive.html">아카이브</a></li>
           <li><a href="contact.html">문의</a></li>
           <li><a href="https://www.youtube.com/@hwadojintv" target="_blank" rel="noopener">유튜브 채널</a></li>
         </ul>
@@ -444,6 +470,7 @@
     <div class="footer-bottom">
       <span>© <span id="year">2026</span> 화도진티비. All rights reserved.</span>
       <span>인천광역시 제물포구 · 영상제작 · 4K 드론 항공촬영</span>
+      <span>최종 수정: 2026-12-04</span>
     </div>
   </div>
 </footer>
