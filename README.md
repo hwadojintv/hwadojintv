@@ -24,6 +24,7 @@ GitHub Pages + 자체 도메인(`hwadojintv.co.kr`)으로 서비스됩니다.
 ├── llms.txt            AI에게 보내는 요약 명함
 ├── llms-full.txt       AI용 전문 안내
 ├── CNAME               커스텀 도메인 (hwadojintv.co.kr)
+├── favicon.ico         루트 파비콘 (브라우저 기본 요청 /favicon.ico)
 └── .nojekyll           GitHub Pages에서 Jekyll 처리 생략
 ```
 
@@ -56,6 +57,15 @@ GitHub Pages + 자체 도메인(`hwadojintv.co.kr`)으로 서비스됩니다.
 ```bash
 grep -rl "010-4455-2001" . | xargs sed -i 's/010-4455-2001/새번호/g'
 ```
+
+### 2-1) 파비콘 바꾸기
+
+파비콘은 대표님 캐리커처(흰 배경 투명 처리본)를 씁니다. 원본 이미지를 새로 받으면 아래 네 가지를 같은 이름으로 다시 만들어 넣으면 됩니다.
+
+- `favicon.ico` (루트 + `assets/img/`) — 16·32·48px 포함
+- `assets/img/favicon-32.png` — 탭 아이콘
+- `assets/img/apple-touch-icon.png` — 192px, 투명 대신 잉크블랙(#0B0B0D) 배경
+- `assets/img/icon-512.png` — 512px
 
 ### 3) 도메인(hwadojintv.co.kr) — 연결 완료
 
